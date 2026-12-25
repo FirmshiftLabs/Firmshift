@@ -12,7 +12,6 @@ Latest release: [GitHub Releases (latest)](https://github.com/FirmshiftLabs/Firm
 | --- | ---: | --- |
 | `Firmshift_2.3.0.zip` | 66,408,570 bytes | `99DDBAAAA766F7250382C11A184D757D0587D6022260B9D08777C78F4860018A` |
 | `Firmshift_T7Pro_1.1.0.zip` | 53,983,158 bytes | `073D60C1696AF8280EB48CB57B78B214A9CD4BA671C8EE77D700A8668AB3C761` |
-| `G7Pair-v0.4.6-Free.zip` | 47,416 bytes | `71BB479AD73696D57359A7752F5EAA942DBB6CEE52CA4F911A1807B374F4BDF8` |
 
 ## Payment Status
 
